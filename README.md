@@ -98,7 +98,7 @@ Every zip **must** contain an `update.json` in the root:
 3. Create the zip:
    - On Windows: select the files/folders → right-click → Send to → Compressed folder
    - On Mac/Linux: `zip -r update-v1.1.0.zip update.json app/ database/ resources/`
-4. Go to https://github.com/Oratile33/assigniq_updates/releases
+4. Go to https://github.com/Oratile33/assigniq_updates1/releases
 5. Click **Draft a new release**
 6. Set the tag to `v1.1.0` (must start with `v`)
 7. Set the release title (e.g. `v1.1.0 — Feature: Agent Linking on User Create`)
